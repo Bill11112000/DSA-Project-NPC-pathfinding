@@ -1,0 +1,14 @@
+{
+  "name": "weighted_detour",
+  "map": "../maps/weighted_detour_10x6.csv",
+  "budgetMs": 5,
+  "batchSize": 5,
+  "expansionCap": 10000,
+  "agents": [
+    { "id": "a1", "start": [0,0], "goal": [9,0] }
+  ],
+  "events": [
+    { "frame": 10, "type": "set_weight", "cell": [1,2], "weight": 1 },
+    { "frame": 20, "type": "block", "cell": [1,2] }
+  ]
+}

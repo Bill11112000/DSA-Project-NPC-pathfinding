@@ -1,0 +1,7 @@
+/target/
+/bin/
+/benchmarks/results/*.csv
+/benchmarks/results/*.md
+/.idea/
+/*.iml
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "name": "no_path",
+  "map": "../maps/no_path_10x10.ascii",
+  "budgetMs": 5,
+  "batchSize": 5,
+  "expansionCap": 10000,
+  "agents": [
+    { "id": "a1", "start": [4,4], "goal": [0,0] }
+  ],
+  "events": []
+}

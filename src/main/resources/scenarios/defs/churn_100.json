@@ -1,0 +1,16 @@
+{
+  "name": "churn_100",
+  "map": "../maps/open_20x20.ascii",
+  "budgetMs": 4,
+  "batchSize": 8,
+  "expansionCap": 20000,
+  "agents": [
+    { "id": "a1", "start": [0,0], "goal": [19,19] },
+    { "id": "a2", "start": [19,0], "goal": [0,19] },
+    { "id": "a3", "start": [0,19], "goal": [19,0] },
+    { "id": "a4", "start": [10,0], "goal": [10,19] },
+    { "id": "a5", "start": [0,10], "goal": [19,10] }
+  ],
+  "events": [],
+  "randomObstacles": { "seed": 42, "count": 100, "startFrame": 0 }
+}
